@@ -10,6 +10,8 @@ import BookingDetailsScreen from '../screens/BookingDetailsScreen';
 import TripsScreen from '../screens/TripsScreen';
 import ProfileScreen from '../screens/ProfileScreen';
 import PaymentsScreen from '../screens/PaymentsScreen';
+import VerifyScreen from '../screens/verifyScreen';
+
 
 
 const Stack = createStackNavigator();
@@ -28,6 +30,8 @@ return (
 <Stack.Screen name="Trips" component={TripsScreen} />
 <Stack.Screen name="Profile" component={ProfileScreen} />
 <Stack.Screen name="Payments" component={PaymentsScreen} />
+<Stack.Screen name="VerifyScreen" component={VerifyScreen} />
+
 </Stack.Navigator>
 );
 }

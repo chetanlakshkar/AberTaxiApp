@@ -1,18 +1,15 @@
-import React, {useState} from 'react';
-import { View, Text, TextInput, TouchableOpacity, StyleSheet } from 'react-native';
+import React from 'react';
+import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 
 
 export default function LoginScreen({ navigation }){
-const [phone, setPhone] = useState('');
 return (
 <View style={styles.container}>
-<Text style={styles.title}>Welcome back</Text>
-<TextInput value={phone} onChangeText={setPhone} placeholder="Phone number" keyboardType="phone-pad" style={styles.input} />
+<Text style={styles.title}>Login</Text>
+
+
 <TouchableOpacity style={styles.btn} onPress={() => navigation.replace('Home')}>
-<Text style={styles.btnText}>Continue</Text>
-</TouchableOpacity>
-<TouchableOpacity onPress={() => navigation.navigate('Signup')} style={{marginTop:12}}>
-<Text>Create new account</Text>
+<Text style={styles.btnText}>Continue to Home</Text>
 </TouchableOpacity>
 </View>
 );
@@ -20,9 +17,8 @@ return (
 
 
 const styles = StyleSheet.create({
-container:{flex:1, padding:24, justifyContent:'center'},
-title:{fontSize:28, fontWeight:'700', marginBottom:24},
-input:{height:50, borderWidth:1, borderColor:'#ddd', borderRadius:8, padding:12, marginBottom:12},
-btn:{height:50, backgroundColor:'#0a84ff', borderRadius:8, justifyContent:'center', alignItems:'center'},
-btnText:{color:'#fff', fontWeight:'600'}
+container:{ flex:1, alignItems:'center', justifyContent:'center', backgroundColor:'#fff' },
+title:{ fontSize:26, fontWeight:'700', marginBottom:20 },
+btn:{ backgroundColor:'#0a84ff', paddingHorizontal:20, paddingVertical:12, borderRadius:10 },
+btnText:{ color:'#fff', fontSize:16, fontWeight:'600' }
 });
